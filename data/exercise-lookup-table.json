@@ -20568,5 +20568,16 @@
     "hevy": {
       "exerciseTitle": "Dragonfly"
     }
+  },
+  {
+    "garmin": {
+      "categoryId": 30,
+      "categoryName": "tricepsExtension",
+      "exerciseId": 2,
+      "exerciseName": "bodyWeightDip"
+    },
+    "hevy": {
+      "exerciseTitle": "Chest Dip"
+    }
   }
 ]
